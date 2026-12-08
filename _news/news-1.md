@@ -1,7 +1,7 @@
 ---
 title: 力羽健身開幕抽獎活動｜預售入會抽 NT$58,888 現金大獎，豐富好禮等你拿！
 date: null
-tag: HOT NEWS
+tag: 企劃活動
 image: /images/uploads/58888_-e5-8e-9f-e5-9c-96-e4-b8-8d-e8-ae-8a_png-e6-a0-bc-e5-bc-8f.png
 excerpt: 力羽健身開幕抽獎活動熱烈登場！預售期間入會即可參加抽獎，有機會將 NT$58,888 現金大獎、Nintendo Switch、50
   吋液晶電視等豐富好禮帶回家...
