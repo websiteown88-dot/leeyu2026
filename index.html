@@ -2,39 +2,94 @@
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>力羽健身 ALPHA 官方網站</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>力羽健身 ALPHA｜台南安南區健身房・私人教練・團體課程</title>
+<meta name="description" content="力羽健身 ALPHA 位於台南市安南區安新五路 106 號，提供重訓、心肺、私人教練與多元團體課程，07:00–23:00 營業。預約專線 06-255-1226。">
+<link rel="canonical" href="https://alphafitness.com.tw/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="力羽健身 ALPHA">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://alphafitness.com.tw/">
+<meta property="og:title" content="力羽健身 ALPHA｜台南安南區健身房">
+<meta property="og:description" content="重訓、心肺、私人教練與多元團體課程，陪你一起 TRY AGAIN。台南市安南區安新五路 106 號，07:00–23:00。">
+<meta property="og:image" content="https://yourimageshare.com/ib/Ly0a7hlOXZ.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "力羽健身 ALPHA",
+  "url": "https://alphafitness.com.tw/",
+  "logo": "https://yourimageshare.com/ib/FAGptR0IBq.png",
+  "image": "https://yourimageshare.com/ib/Ly0a7hlOXZ.png",
+  "telephone": "+886-6-255-1226",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "安新五路 106 號",
+    "addressLocality": "安南區",
+    "addressRegion": "台南市",
+    "addressCountry": "TW"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "07:00",
+    "closes": "23:00"
+  }],
+  "sameAs": ["https://line.me/R/ti/p/@alphafitness"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://yourimageshare.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/lucide@0.383.0/dist/umd/lucide.min.js"></script>
-<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  // ⚠️ 請將 G-XXXXXXXXXX 替換為您的 GA4 評估 ID
-  gtag('config', 'G-XXXXXXXXXX');
+  // Netlify Identity 只在「後台邀請／重設密碼」連結進站時才載入，一般訪客不需要
+  if (/(invite|recovery|confirmation|email_change)_token=|access_token=/.test(location.hash)) {
+    var nis = document.createElement('script');
+    nis.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+    nis.onload = function () {
+      window.netlifyIdentity.on('init', function (user) {
+        if (!user) window.netlifyIdentity.on('login', function () { document.location.href = '/admin/'; });
+      });
+    };
+    document.head.appendChild(nis);
+  }
 </script>
 
 <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  // ⚠️ 請將 YOUR_PIXEL_ID 替換為您的 Pixel ID
-  fbq('init', 'YOUR_PIXEL_ID');
-  fbq('track', 'PageView');
+  // ====================================================
+  // 📊 追蹤碼設定：拿到 ID 後只要改這兩行
+  // ====================================================
+  var GA4_ID = '';        // 例如 'G-ABC123XYZ9'
+  var META_PIXEL_ID = ''; // 例如 '123456789012345'
+
+  if (GA4_ID) {
+    var gs = document.createElement('script');
+    gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_ID;
+    document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+
+  if (META_PIXEL_ID) {
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', META_PIXEL_ID);
+    fbq('track', 'PageView');
+  }
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
 
 <style>
 /* --- 全局響應式比例 --- */
@@ -1174,7 +1229,7 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
   </div>
 </a>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 lucide.createIcons();
 document.getElementById('current-year').innerText = new Date().getFullYear();
 
@@ -1228,7 +1283,10 @@ function showCopySuccess(btn) {
   }, 2000);
 }
 
-window.addEventListener('load', () => {
+let siteInitDone = false;
+function initSite() {
+  if (siteInitDone) return;
+  siteInitDone = true;
   setTimeout(() => {
     document.getElementById('initial-loader').classList.add('loader-hidden');
     initScrollReveal();
@@ -1243,8 +1301,14 @@ window.addEventListener('load', () => {
         navigateTo(targetId, false);
       }
     }
-  }, 1000); 
-});
+  }, 400);
+}
+// 不等所有圖片下載完，HTML 就緒就開始顯示
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initSite);
+} else {
+  initSite();
+}
 
 // 監聽瀏覽器的「上一頁/下一頁」按鈕
 window.addEventListener('popstate', (e) => {
@@ -1413,11 +1477,13 @@ function stopTimer() {
     timerInterval = null;
   }
 }
-  const targetDate = new Date();
-targetDate.setDate(targetDate.getDate() + 15); 
-targetDate.setHours(0, 0, 0, 0);
+// 倒數截止時間：請填固定日期（例如 '2027-01-31T23:59:59+08:00'）。
+// 不要用「現在 + N 天」，那樣每位訪客每次進站都會重新倒數。留空則不倒數。
+const PRESALE_END = '';
+const targetDate = PRESALE_END ? new Date(PRESALE_END) : null;
 
 function updateTimer() {
+  if (!targetDate) return;
   const now = new Date();
   const difference = targetDate - now;
 
@@ -1472,35 +1538,50 @@ function submitToGoogle(e, type, successId, containerId) {
   const payload = { type: type, data: payloadData };
 
   // ========================================================
-  // 📊 發送行銷追蹤事件 (GA4 & Meta Pixel)
+  // 送出資料：確認送達 Google 後才顯示成功；失敗時保留資料並提示改用 LINE／電話
+  // （no-cors：只要請求到達 Google 就算成功，不受 Apps Script 回應格式影響）
   // ========================================================
-  if (typeof gtag === 'function') {
-    gtag('event', 'generate_lead', {
-      event_category: 'Form Submit',
-      event_label: type
-    });
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const btnHTML = submitBtn ? submitBtn.innerHTML : '';
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = '0.7';
+    submitBtn.innerHTML = '<span class="block w-full text-center py-1">送出中…</span>';
   }
-  if (typeof fbq === 'function') {
-    fbq('track', 'Lead', { content_name: type });
-  }
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 15000);
 
-  // 呼叫樂觀 UI 顯示函數
-  showOptimisticSuccess(type, containerId, successId);
-
-  // ========================================================
-  // 背景默默發送資料 (Fire-and-Forget)
-  // ========================================================
   fetch(scriptURL, {
     method: 'POST',
+    mode: 'no-cors',
     headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body: JSON.stringify(payload),
-    keepalive: true // 告知瀏覽器即使網頁關閉，也要盡力把 Request 送出
+    keepalive: true,
+    signal: controller.signal
   })
-  .then(response => { console.log('背景資料傳送成功'); })
-  .catch(error => { console.error('背景資料傳送失敗', error.message); });
-
-  // 清空表單
-  form.reset();
+  .then(() => {
+    // 📊 確認送達後才記錄名單事件，避免失敗的送出也被算成轉換
+    if (typeof gtag === 'function') {
+      gtag('event', 'generate_lead', { event_category: 'Form Submit', event_label: type });
+    }
+    if (typeof fbq === 'function') {
+      fbq('track', 'Lead', { content_name: type });
+    }
+    showOptimisticSuccess(type, containerId, successId);
+    form.reset();
+  })
+  .catch(error => {
+    console.error('表單送出失敗', error && error.message);
+    alert('抱歉，網路不穩定，資料沒有送出成功。\n請稍後再試一次，或直接加入 LINE @alphafitness、來電 06-255-1226，我們會盡快為您服務。');
+  })
+  .finally(() => {
+    clearTimeout(timeoutId);
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '';
+      submitBtn.innerHTML = btnHTML;
+    }
+  });
 }
 
 // 將切換成功畫面的邏輯獨立出來，方便防機器人機制共用
@@ -1573,7 +1654,8 @@ function handleCorpSubmit(e) { submitToGoogle(e, 'corp', 'corp-success', 'corp-f
 // 🏋️ 動態場館載入
 // =====================================================
 async function loadFacilities() {
-  const files = ['facility-1','facility-2','facility-3','facility-4','facility-5','facility-6','facility-7','facility-8'];
+  const index = await getContentIndex();
+  const files = (index && index.facilities && index.facilities.length) ? index.facilities : ['facility-1','facility-2','facility-3','facility-4','facility-5','facility-6','facility-7','facility-8'];
   const results = await Promise.all(files.map(async file => {
     try {
       const res = await fetch(`/_facilities/${file}.md`);
@@ -1623,9 +1705,16 @@ function renderFacilities(items) {
 async function loadCourses() {
   const items = [];
   try {
-    const res = await fetch('https://api.github.com/repos/websiteown88-dot/leeyu2026/contents/_courses');
-    const files = await res.json();
-    const mdFiles = files.filter(f => f.name.endsWith('.md'));
+    const index = await getContentIndex();
+    let mdFiles;
+    if (index && index.courses && index.courses.length) {
+      mdFiles = index.courses.map(name => ({ name: name + '.md' }));
+    } else {
+      // 備援：GitHub API（每個 IP 每小時只有 60 次額度）
+      const res = await fetch('https://api.github.com/repos/websiteown88-dot/leeyu2026/contents/_courses');
+      const files = await res.json();
+      mdFiles = files.filter(f => f.name.endsWith('.md'));
+    }
     const results = await Promise.all(mdFiles.map(async file => {
       try {
         const r = await fetch(`/_courses/${file.name}`);
@@ -1770,7 +1859,8 @@ function parseMarkdown(md) {
   if (!md) return '';
   return md
     .replace(/^### (.+)$/gm, '<h3>$1</h3>')
-    .replace(/^## (.+)$/gm, '<h2>$2</h2>')
+    .replace(/^## (.+)$/gm, '<h2>$1</h2>')
+    .replace(/(^|[^"'>])(https?:\/\/[^\s<]+)/g, '$1<a href="$2" target="_blank" rel="noopener" class="text-[#A66E38] underline break-all">$2</a>')
     .replace(/\*\*(.+?)\*\*/g, '<strong class="font-bold text-[#A66E38]">$1</strong>')
     .replace(/^> (.+)$/gm, '<blockquote class="bg-white p-6 md:p-8 rounded-2xl border-l-4 border-[#A66E38] shadow-sm my-10 text-[#3E2D20] text-lg font-bold italic">$1</blockquote>')
     .replace(/^- (.+)$/gm, '<li>$1</li>')
@@ -1780,23 +1870,52 @@ function parseMarkdown(md) {
     .replace(/<p><\/p>/g, '');
 }
 
-// 解析 Markdown Front Matter
+// 解析 Markdown Front Matter（支援 Windows 換行與 YAML 折行）
 function parseFrontMatter(text) {
-  const match = text.match(/^---\n([\s\S]+?)\n---\n([\s\S]*)$/);
+  text = text.replace(/\r\n/g, '\n');
+  const match = text.match(/^---\n([\s\S]+?)\n---\n?([\s\S]*)$/);
   if (!match) return { data: {}, content: text };
   const data = {};
+  let lastKey = null;
   match[1].split('\n').forEach(line => {
-    const [key, ...val] = line.split(':');
-    if (key && val.length) {
-      data[key.trim()] = val.join(':').trim().replace(/^["']|["']$/g, '');
+    // 縮排開頭 = 上一個欄位的延續（CMS 會把長摘要折成多行）
+    if (/^\s+\S/.test(line) && lastKey) {
+      data[lastKey] = (data[lastKey] + ' ' + line.trim()).trim();
+      return;
     }
+    const idx = line.indexOf(':');
+    if (idx <= 0) return;
+    const key = line.slice(0, idx).trim();
+    let val = line.slice(idx + 1).trim().replace(/^["']|["']$/g, '');
+    if (val === 'null') val = '';
+    data[key] = val;
+    lastKey = key;
   });
   return { data, content: match[2] };
 }
 
+// 內容清單：優先讀 Netlify 建置時產生的 content-index.json，讀不到再用備援
+let contentIndexPromise = null;
+function getContentIndex() {
+  if (!contentIndexPromise) {
+    contentIndexPromise = fetch('/content-index.json', { cache: 'no-cache' })
+      .then(r => (r.ok ? r.json() : null))
+      .catch(() => null);
+  }
+  return contentIndexPromise;
+}
+
+// 日期字串 2026.12.31 → Date（當天結束）
+function parseCmsDate(str, endOfDay) {
+  const m = String(str || '').match(/(\d{4})[.\/-](\d{1,2})[.\/-](\d{1,2})/);
+  if (!m) return null;
+  return endOfDay ? new Date(+m[1], +m[2] - 1, +m[3], 23, 59, 59) : new Date(+m[1], +m[2] - 1, +m[3]);
+}
+
 // 載入新聞列表
 async function loadNews() {
-  const newsFiles = ['news-1', 'news-2', 'news-3'];
+  const index = await getContentIndex();
+  const newsFiles = (index && index.news && index.news.length) ? index.news : ['news-1', 'news-2', 'news-3'];
   const results = await Promise.all(newsFiles.map(async file => {
     try {
       const res = await fetch(`/_news/${file}.md`);
@@ -1804,10 +1923,14 @@ async function loadNews() {
       const text = await res.text();
       const { data, content } = parseFrontMatter(text);
       if (data.published === 'false' || data.published === false) return null;
+      const exp = parseCmsDate(data.expires, true);
+      if (exp && exp < new Date()) return null; // 已過下架日期
       return { ...data, content, slug: file };
     } catch(e) { return null; }
   }));
   const articles = results.filter(Boolean);
+  // 最新的排最前面
+  articles.sort((a, b) => ((parseCmsDate(b.date) || 0) - (parseCmsDate(a.date) || 0)));
   renderNewsGrid(articles);
   renderNewsGrid(articles, 'home-news-grid');
 }
@@ -1919,16 +2042,6 @@ function renderNewsGrid(articles, targetId = 'news-grid') {
 
 
 // 頁面載入時執行
-// Netlify Identity 登入後自動跳轉後台
-if (window.netlifyIdentity) {
-  window.netlifyIdentity.on('init', user => {
-    if (!user) {
-      window.netlifyIdentity.on('login', () => {
-        document.location.href = '/admin/';
-      });
-    }
-  });
-}
 
 function handleContactSubmit(e) { submitToGoogle(e, 'contact', 'contact-success', 'contact-form-container'); }
 function handlePresaleSubmit(e) { submitToGoogle(e, 'presale', 'presale-success', 'presale-form-container'); }

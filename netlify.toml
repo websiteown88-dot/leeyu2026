@@ -1,3 +1,12 @@
+[build]
+  publish = "."
+  command = "node scripts/build-content-index.js"
+
+[[headers]]
+  for = "/content-index.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
 [[headers]]
   for = "/_news/*"
   [headers.values]

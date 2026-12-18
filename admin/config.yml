@@ -16,7 +16,8 @@ collections:
     summary: "{{title}} — {{date}}"
     fields:
       - { label: "標題", name: "title", widget: "string" }
-      - { label: "日期", name: "date", widget: "date", format: "YYYY.MM.DD" }
+      - { label: "日期", name: "date", widget: "datetime", format: "YYYY.MM.DD", date_format: "YYYY.MM.DD", time_format: false }
+      - { label: "下架日期（選填，過了這天自動隱藏）", name: "expires", widget: "datetime", format: "YYYY.MM.DD", date_format: "YYYY.MM.DD", time_format: false, required: false }
       - label: "分類標籤"
         name: "tag"
         widget: "select"

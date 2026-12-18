@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-18T16:06:55.264Z",
+  "news": [
+    "news-1",
+    "news-2",
+    "news-3"
+  ],
+  "courses": [
+    "course-1",
+    "course-2",
+    "course-3",
+    "course-4",
+    "course-5",
+    "course-6",
+    "course-7",
+    "course-8",
+    "course-9",
+    "course-10",
+    "course-11",
+    "course-20260409144810",
+    "course-20260409144910",
+    "course-20260409165402",
+    "course-20260409170005"
+  ],
+  "facilities": [
+    "facility-1",
+    "facility-2",
+    "facility-3",
+    "facility-4",
+    "facility-5",
+    "facility-6",
+    "facility-7",
+    "facility-8"
+  ]
+}
