@@ -11,8 +11,8 @@ collections:
   - name: "news"
     label: "最新消息"
     folder: "_news"
-    create: false
-    slug: "{{slug}}"
+    create: true
+    slug: "news-{{year}}{{month}}{{day}}{{hour}}{{minute}}{{second}}"
     summary: "{{title}} — {{date}}"
     fields:
       - { label: "標題", name: "title", widget: "string" }
