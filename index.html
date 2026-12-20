@@ -284,9 +284,9 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
 <div id="initial-loader" class="fixed inset-0 z-[99999] bg-[#FDFBF7] flex flex-col items-center justify-center transition-all duration-700 ease-[cubic-bezier(0.76,0,0.24,1)] px-4 overflow-hidden hardware-accelerate">
   <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-[#D4A373] blur-[100px] md:blur-[150px] rounded-full opacity-30 animate-pulse pointer-events-none hardware-accelerate"></div>
   <div class="text-center flex flex-col items-center mb-10 z-10">
-    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-[0.2em] md:tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-[#A66E38] via-[#8C4A28] to-[#A66E38] bg-[length:200%_auto] mb-3 md:mb-5 drop-shadow-sm premium-title-anim" style="animation-duration: 4s; font-family: 'Noto Sans TC', sans-serif;">
+    <div class="text-4xl md:text-5xl lg:text-6xl font-black tracking-[0.2em] md:tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-[#A66E38] via-[#8C4A28] to-[#A66E38] bg-[length:200%_auto] mb-3 md:mb-5 drop-shadow-sm premium-title-anim" style="animation-duration: 4s; font-family: 'Noto Sans TC', sans-serif;">
       力羽健身
-    </h1>
+    </div>
     <div class="text-2xl md:text-3xl lg:text-4xl font-black text-[#3E2D20] tracking-[0.3em] md:tracking-[0.4em] premium-title-anim" style="animation-delay: 200ms;">
       TRY AGAIN
     </div>
@@ -317,7 +317,7 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
       </div>
 
       <div class="md:hidden flex items-center">
-        <button onclick="toggleMobileMenu()" class="text-[#7A6352] hover:text-[#A66E38] focus:outline-none">
+        <button onclick="toggleMobileMenu()" aria-label="開啟選單" class="text-[#7A6352] hover:text-[#A66E38] focus:outline-none">
           <i data-lucide="menu" id="menu-icon-open" class="w-7 h-7"></i>
           <i data-lucide="x" id="menu-icon-close" class="w-7 h-7 hidden"></i>
         </button>
@@ -369,7 +369,7 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
             <span class="block text-4xl sm:text-5xl md:text-7xl text-white/95 mt-2 font-black tracking-widest drop-shadow-[0_4px_15px_rgba(0,0,0,0.8)] font-sans">
               𝙏𝙍𝙔 𝘼𝙂𝘼𝙄𝙉
             </span>
-          </h1>
+          <span class="sr-only">｜台南安南區健身俱樂部</span></h1>
         </div>
 
         <p class="mt-4 text-lg sm:text-xl text-[#D4A373] md:text-2xl font-bold italic tracking-widest text-center mx-auto stagger-item delay-200 relative z-20 drop-shadow-md">
@@ -568,8 +568,8 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
 
 <section id="about" class="page-section page-enter bg-[#FDFBF7]">
   <div class="text-center py-16 md:py-24 bg-[#F5EFE6] border-b border-[#E8DFD5]">
-    <h2 class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Brand Origin</h2>
-    <h1 class="text-3xl md:text-5xl font-black text-[#3E2D20] premium-title-anim">關於力羽</h1>
+    <p class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Brand Origin</p>
+    <h2 class="text-3xl md:text-5xl font-black text-[#3E2D20] premium-title-anim">關於力羽</h2>
     <div class="w-24 h-1 bg-[#A66E38] mx-auto mt-6 rounded-full"></div>
     <p class="mt-8 text-[#7A6352] max-w-2xl mx-auto text-lg md:text-xl font-medium leading-relaxed px-4 text-center">
       力羽健身房的誕生，並非源自一場精算過的商業計畫；<br class="hidden md:block">而是來自一段極為真實、貼近你我日常的生命軌跡。
@@ -679,21 +679,21 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
           <li class="bg-[#FDFBF7] p-6 md:p-8 rounded-2xl border border-[#F0E8DE] hover:shadow-md transition-shadow">
             <div class="flex items-center gap-3 mb-4">
               <i data-lucide="shield-check" class="text-[#A66E38] w-8 h-8 flex-shrink-0"></i>
-              <h4 class="text-xl font-bold text-[#3E2D20]">卸下心理包袱</h4>
+              <h3 class="text-xl font-bold text-[#3E2D20]">卸下心理包袱</h3>
             </div>
             <p class="text-[#7A6352] leading-relaxed">打造友善、無壓力的空間，讓你不再害怕被比較，勇敢踏出第一步。</p>
           </li>
           <li class="bg-[#FDFBF7] p-6 md:p-8 rounded-2xl border border-[#F0E8DE] hover:shadow-md transition-shadow">
             <div class="flex items-center gap-3 mb-4">
               <i data-lucide="unlock" class="text-[#A66E38] w-8 h-8 flex-shrink-0"></i>
-              <h4 class="text-xl font-bold text-[#3E2D20]">打破價格高牆</h4>
+              <h3 class="text-xl font-bold text-[#3E2D20]">打破價格高牆</h3>
             </div>
             <p class="text-[#7A6352] leading-relaxed">建立可負擔、可持續的收費結構，不讓金錢成為健康的絆腳石。</p>
           </li>
           <li class="bg-[#FDFBF7] p-6 md:p-8 rounded-2xl border border-[#F0E8DE] hover:shadow-md transition-shadow sm:col-span-2">
             <div class="flex items-center gap-3 mb-4">
               <i data-lucide="award" class="text-[#A66E38] w-8 h-8 flex-shrink-0"></i>
-              <h4 class="text-xl font-bold text-[#3E2D20]">捍衛專業價值</h4>
+              <h3 class="text-xl font-bold text-[#3E2D20]">捍衛專業價值</h3>
             </div>
             <p class="text-[#7A6352] leading-relaxed">給予專業教練應有的尊重與發揮舞台，讓他們能全心專注於成就你的健康。</p>
           </li>
@@ -716,8 +716,8 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
 <section id="news" class="page-section page-enter bg-[#FDFBF7]">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <div class="text-center mb-16 stagger-item delay-100">
-      <h2 class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Latest News</h2>
-      <h1 class="text-3xl md:text-4xl font-extrabold text-[#3E2D20] premium-title-anim">最新消息</h1>
+      <p class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Latest News</p>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-[#3E2D20] premium-title-anim">最新消息</h2>
       <div class="w-24 h-1 bg-[#A66E38] mx-auto mt-6 rounded-full"></div>
       <p class="mt-6 text-[#7A6352] max-w-2xl mx-auto text-lg text-center px-4">
         掌握力羽健身 ALPHA 的第一手資訊、活動快訊與最新優惠。
@@ -748,7 +748,7 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
         <span id="news-detail-tag" class="bg-white/90 text-[#3E2D20] text-xs font-bold px-3 py-1 rounded shadow-sm"></span>
         <span id="news-detail-date" class="text-white/80 font-medium tracking-widest text-sm"></span>
       </div>
-      <h1 id="news-detail-title" class="text-2xl sm:text-3xl md:text-5xl font-extrabold text-white leading-tight drop-shadow-md"></h1>
+      <h2 id="news-detail-title" class="text-2xl sm:text-3xl md:text-5xl font-extrabold text-white leading-tight drop-shadow-md"></h2>
     </div>
   </div>
   <div class="max-w-3xl mx-auto px-6 sm:px-8 mt-10 md:mt-12">
@@ -771,8 +771,8 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
 <section id="facilities" class="page-section page-enter py-16 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16 stagger-item delay-100">
-      <h2 class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Premium Facilities</h2>
-      <h1 class="text-3xl md:text-5xl font-black text-[#3E2D20] premium-title-anim">場館介紹</h1>
+      <p class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Premium Facilities</p>
+      <h2 class="text-3xl md:text-5xl font-black text-[#3E2D20] premium-title-anim">場館介紹</h2>
       <div class="w-24 h-1 bg-[#A66E38] mx-auto mt-6 rounded-full"></div>
       <p class="mt-6 text-[#7A6352] max-w-2xl mx-auto text-lg text-center font-medium px-4">
         斥資打造最高規格的硬體設備，將多元運動項目完美整合，滿足全方位訓練需求.
@@ -790,13 +790,13 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
     <div class="text-center mb-16 md:mb-32 stagger-item delay-100 relative">
       <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[100px] md:text-[200px] font-black text-[#F0E8DE] opacity-50 pointer-events-none z-0 tracking-tighter hidden md:block">TEAM</div>
       <div class="relative z-10">
-        <h2 class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-3 flex items-center justify-center">
+        <p class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-3 flex items-center justify-center">
           <i data-lucide="network" class="w-4 h-4 mr-2"></i> Our Health Ecosystem
-        </h2>
-        <h1 class="text-3xl md:text-5xl lg:text-6xl font-black text-[#3E2D20] premium-title-anim leading-tight">
+        </p>
+        <h2 class="text-3xl md:text-5xl lg:text-6xl font-black text-[#3E2D20] premium-title-anim leading-tight">
           不再是單打獨鬥的訓練<br>
           <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#A66E38] to-[#8C4A28] mt-2 block">這是一個為你運轉的健康生態系</span>
-        </h1>
+        </h2>
         <div class="w-24 h-1.5 bg-gradient-to-r from-[#D4A373] to-[#A66E38] mx-auto mt-8 mb-8 rounded-full"></div>
         <div class="max-w-3xl mx-auto text-center px-4">
           <p class="text-[#7A6352] text-lg md:text-xl leading-relaxed font-medium">
@@ -914,8 +914,8 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     
     <div class="text-center mb-16 md:mb-24 stagger-item delay-100">
-      <h2 class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Programs & Classes</h2>
-      <h1 class="text-3xl md:text-5xl font-black text-[#3E2D20] premium-title-anim">專業課程介紹</h1>
+      <p class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Programs & Classes</p>
+      <h2 class="text-3xl md:text-5xl font-black text-[#3E2D20] premium-title-anim">專業課程介紹</h2>
       <div class="w-24 h-1 bg-[#A66E38] mx-auto mt-6 rounded-full"></div>
       <p class="mt-6 text-[#7A6352] max-w-2xl mx-auto text-lg text-center font-medium px-4">
         告別枯燥乏味的單一訓練！我們將專業系統化，搭配頂尖師資，從爆汗燃脂到長輩防跌，滿足全齡的健康需求.
@@ -931,8 +931,8 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
 <section id="contact" class="page-section page-enter py-16 bg-[#FAF7F2]">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16 stagger-item delay-100">
-      <h2 class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Contact Us</h2>
-      <h1 class="text-3xl md:text-4xl font-extrabold text-[#3E2D20] premium-title-anim">聯絡我們</h1>
+      <p class="text-sm font-bold tracking-widest text-[#9C8777] uppercase mb-2">Contact Us</p>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-[#3E2D20] premium-title-anim">聯絡我們</h2>
       <div class="w-24 h-1 bg-[#A66E38] mx-auto mt-6 rounded-full"></div>
       <p class="mt-6 text-[#7A6352] max-w-2xl mx-auto text-lg text-center font-medium px-4">
         無論是預約參觀、企業合作洽詢或有任何疑問，都歡迎隨時與我們聯繫.
@@ -993,10 +993,10 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
           <div class="pt-8 mt-8 border-t border-[#E8DFD5]">
             <h4 class="text-[#9C8777] text-sm mb-4 tracking-wider font-bold">追蹤我們的社群</h4>
             <div class="flex space-x-4">
-              <a href="https://www.facebook.com/share/1Ai8FBmS6P/?mibextid=wwXIfr" target="_blank" rel="noreferrer" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all transform hover:-translate-y-1 shadow-sm border border-[#E8DFD5]">
+              <a href="https://www.facebook.com/share/1Ai8FBmS6P/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="力羽健身 Facebook 粉絲專頁" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all transform hover:-translate-y-1 shadow-sm border border-[#E8DFD5]">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
               </a>
-              <a href="https://www.instagram.com/leeyu04gym?igsh=Nzlzc3FtNXE2eHoz" target="_blank" rel="noreferrer" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 shadow-sm border border-[#E8DFD5]">
+              <a href="https://www.instagram.com/leeyu04gym?igsh=Nzlzc3FtNXE2eHoz" target="_blank" rel="noreferrer" aria-label="力羽健身 Instagram" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 shadow-sm border border-[#E8DFD5]">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
               </a>
             </div>
@@ -1108,7 +1108,7 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
       <div class="inline-block relative mb-6 premium-title-anim group mx-4">
         <div class="absolute inset-0 bg-gradient-to-r from-[#F0E8DE] via-[#D4A373] to-[#A66E38] rounded-2xl blur-[10px] opacity-80 animate-pulse"></div>
         <div class="relative px-6 py-4 md:px-10 md:py-6 bg-[#1A1410]/90 backdrop-blur-md border-2 border-[#D4A373] rounded-2xl shadow-[0_0_30px_rgba(212,163,115,0.4)]">
-          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-3d-premium tracking-widest m-0" style="font-family: 'Noto Sans TC', sans-serif;">全新型態 健身俱樂部</h1>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-3d-premium tracking-widest m-0" style="font-family: 'Noto Sans TC', sans-serif;">全新型態 健身俱樂部</h2>
         </div>
       </div>
       
@@ -1177,13 +1177,13 @@ h1, h2, h3, h4, h5, h6 { word-break: keep-all; overflow-wrap: break-word; line-b
 歡迎加入我們的社群，掌握最新消息！
 </p>
 <div class="flex justify-start space-x-4">
-<a href="https://www.facebook.com/share/1Ai8FBmS6P/?mibextid=wwXIfr" target="_blank" rel="noreferrer" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 border border-[#E8DFD5] shadow-sm">
+<a href="https://www.facebook.com/share/1Ai8FBmS6P/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="力羽健身 Facebook 粉絲專頁" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 border border-[#E8DFD5] shadow-sm">
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
 </a>
-<a href="https://www.instagram.com/leeyu04gym?igsh=Nzlzc3FtNXE2eHoz" target="_blank" rel="noreferrer" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 border border-[#E8DFD5] shadow-sm">
+<a href="https://www.instagram.com/leeyu04gym?igsh=Nzlzc3FtNXE2eHoz" target="_blank" rel="noreferrer" aria-label="力羽健身 Instagram" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 border border-[#E8DFD5] shadow-sm">
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
 </a>
-<a href="https://line.me/R/ti/p/@alphafitness" target="_blank" rel="noreferrer" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 border border-[#E8DFD5] shadow-sm">
+<a href="https://line.me/R/ti/p/@alphafitness" target="_blank" rel="noreferrer" aria-label="力羽健身 LINE 官方帳號" class="bg-white flex items-center justify-center w-11 h-11 rounded-full text-[#A66E38] hover:bg-[#A66E38] hover:text-white transition-all duration-300 transform hover:-translate-y-1 border border-[#E8DFD5] shadow-sm">
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>
 </a>
 </div>
@@ -1867,7 +1867,7 @@ function renderCourses(items) {
       return `
         <div class="bg-[#FDFBF7] rounded-3xl overflow-hidden shadow-sm border border-[#E8DFD5] group hover-glow-card flex flex-col ${cardSpanClass}">
           <div class="relative ${imgHeightClass} overflow-hidden bg-white hardware-accelerate">
-            <img src="${imgUrl}" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-90">
+            <img src="${imgUrl}" alt="${c.name || '課程'}" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-90">
             ${levelText}
           </div>
           <div class="p-6 md:p-8 flex flex-col flex-grow bg-white border-t border-[#E8DFD5]">
