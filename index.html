@@ -1351,9 +1351,14 @@ function initSite() {
     
     // 檢查網址列是否有 hash (例如 #presale)，若有則直接跳轉
     if(window.location.hash) {
-      const targetId = window.location.hash.substring(1);
-      if(document.getElementById(targetId)) {
-        navigateTo(targetId, false);
+      const route = parseRouteHash(window.location.hash);
+      if (route.slug) {
+        openNewsDetail(route.slug, false);
+      } else if (route.page && document.getElementById(route.page)) {
+        navigateTo(route.page, false);
+        if (('#' + route.page) !== window.location.hash) {
+          window.history.replaceState({ page: route.page }, '', '#' + route.page);
+        }
       }
     }
   }, 400);
@@ -1367,8 +1372,11 @@ if (document.readyState === 'loading') {
 
 // 監聽瀏覽器的「上一頁/下一頁」按鈕
 window.addEventListener('popstate', (e) => {
-  if (e.state && e.state.page) {
-    navigateTo(e.state.page, false);
+  const state = e.state || parseRouteHash(window.location.hash);
+  if (state && state.slug) {
+    openNewsDetail(state.slug, false);
+  } else if (state && state.page && document.getElementById(state.page)) {
+    navigateTo(state.page, false);
   } else {
     navigateTo('home', false);
   }
@@ -2013,9 +2021,11 @@ function renderHomeNewsList(articles) {
   }).join('');
 }
 
-async function openNewsDetail(slug) {
+// 消息內頁網址格式：#news/news-1（帶文章編號，複製連結貼到別處也能直接打開這篇）
+async function openNewsDetail(slug, pushToHistory = true) {
   try {
-    const res = await fetch(`/_news/${slug}.md`);
+    const res = await fetch(`/_news/${encodeURIComponent(slug)}.md`);
+    if (!res.ok) throw new Error('找不到文章：' + slug);
     const text = await res.text();
     const { data, content } = parseFrontMatter(text);
 
@@ -2025,11 +2035,41 @@ async function openNewsDetail(slug) {
     document.getElementById('news-detail-title').textContent = data.title || '';
     document.getElementById('news-detail-body').innerHTML = parseMarkdown(content);
 
-    navigateTo('news-detail-dynamic');
+    navigateTo('news-detail-dynamic', false);
+    const newHash = `#news/${slug}`;
+    if (pushToHistory) {
+      window.history.pushState({ page: 'news-detail-dynamic', slug }, '', newHash);
+      // GA4 虛擬頁面瀏覽：每篇文章分開記錄
+      if (typeof gtag === 'function') {
+        gtag('event', 'page_view', {
+          page_title: (data.title || '') + '｜力羽健身 ALPHA',
+          page_location: window.location.href,
+          page_path: `/news/${slug}`
+        });
+      }
+      if (typeof fbq === 'function') {
+        fbq('track', 'ViewContent', { content_name: data.title || slug });
+      }
+    } else if (window.location.hash !== newHash) {
+      window.history.replaceState({ page: 'news-detail-dynamic', slug }, '', newHash);
+    }
     lucide.createIcons();
   } catch(e) {
     console.error('無法載入文章', e);
+    // 文章不存在（編號打錯或已下架）就改顯示消息列表，不留空白頁
+    navigateTo('news', false);
+    window.history.replaceState({ page: 'news' }, '', '#news');
   }
+}
+
+// 解析網址 hash：回傳 { page, slug }
+function parseRouteHash(hash) {
+  const h = (hash || '').replace(/^#/, '');
+  const m = h.match(/^news\/([^/?#]+)$/);
+  if (m) return { page: 'news-detail-dynamic', slug: decodeURIComponent(m[1]) };
+  // 舊格式 #news-detail-dynamic 沒有文章編號，改導到消息列表
+  if (h === 'news-detail-dynamic') return { page: 'news' };
+  return { page: h };
 }
 
 function renderNewsGrid(articles, targetId = 'news-grid') {
